@@ -208,11 +208,54 @@
     }, { passive: true });
   }
 
+  // Mobile drawer interaction logic
+  function setupMobileNav() {
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const drawer = document.getElementById('mobile-nav-drawer');
+    const overlay = document.getElementById('mobile-nav-overlay');
+    const links = document.querySelectorAll('.mobile-nav-link, .mobile-cta-btn');
+
+    if (!menuBtn || !drawer) return;
+
+    function toggleMenu(open) {
+      const isOpen = typeof open === 'boolean' ? open : !drawer.classList.contains('open');
+      menuBtn.classList.toggle('open', isOpen);
+      drawer.classList.toggle('open', isOpen);
+      menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      drawer.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+      document.body.style.overflow = isOpen ? 'hidden' : '';
+    }
+
+    menuBtn.addEventListener('click', () => toggleMenu());
+    if (overlay) overlay.addEventListener('click', () => toggleMenu(false));
+
+    links.forEach(link => {
+      link.addEventListener('click', () => toggleMenu(false));
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && drawer.classList.contains('open')) {
+        toggleMenu(false);
+      }
+    });
+  }
+
   // Event Listeners
   window.addEventListener('scroll', updateScroll, { passive: true });
   document.addEventListener('scroll', updateScroll, { passive: true });
+  
+  let lastWidth = window.innerWidth;
+  let lastHeight = window.innerHeight;
+
   window.addEventListener('resize', () => {
-    resizeCanvas();
+    const w = window.innerWidth;
+    const h = window.innerHeight;
+    // On mobile, ignore minor height fluctuations caused by URL bar collapsing
+    if (w !== lastWidth || Math.abs(h - lastHeight) > 80) {
+      lastWidth = w;
+      lastHeight = h;
+      resizeCanvas();
+    }
     updateScroll();
   }, { passive: true });
 
@@ -239,5 +282,6 @@
   updateScroll();
   preloadImages();
   setupNavObserver();
+  setupMobileNav();
   requestAnimationFrame(loop);
 })();
