@@ -1,0 +1,14 @@
+# Operating System Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Temporary / Zip archives
+*.zip
+*.log
+
+# Editor directories
+.vscode/
+.idea/

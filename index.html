@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayush Rajput — Web Developer & UI/UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Minimal Frame Preloader -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <div class="loader-spinner"></div>
+      <div id="loader-text" class="loader-text">Loading portfolio 0%</div>
+      <div class="loader-bar-bg">
+        <div id="loader-bar" class="loader-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Background Sticky Canvas for Video Frames -->
+  <div class="canvas-viewport">
+    <canvas id="scroll-canvas"></canvas>
+    <!-- Cinematic Vignette & Ambient Glow Overlays -->
+    <div class="canvas-overlay"></div>
+  </div>
+
+  <!-- Main Website Interactive Content -->
+  <div class="site-wrapper">
+
+    <!-- Navigation Bar -->
+    <header class="navbar-wrapper">
+      <nav class="navbar">
+        <a href="#" class="brand-logo">AYUSHWEB</a>
+        
+        <div class="nav-pill-group">
+          <a href="#about" class="nav-pill active">About</a>
+          <a href="#projects" class="nav-pill">Projects</a>
+          <a href="#services" class="nav-pill">Services</a>
+          <a href="#testimonials" class="nav-pill">Testimonials</a>
+          <a href="#contact" class="nav-pill">Contact</a>
+        </div>
+
+        <a href="#contact" class="btn-primary cta-btn">
+          <span>Start a Project</span>
+          <span class="btn-arrow-circle">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </span>
+        </a>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <!-- Ambient Orange Glows -->
+      <div class="ambient-glow glow-left"></div>
+      <div class="ambient-glow glow-right"></div>
+
+      <!-- Giant Editorial Background Typography -->
+      <div class="hero-typography-container">
+        <span class="hero-eyebrow">HI, I am</span>
+        <h1 class="hero-giant-name">Ayush Rajput</h1>
+      </div>
+
+      <!-- Hero Bottom Content Grid -->
+      <div class="hero-bottom-grid">
+        <!-- Left Column: Trust tag, Headline, CTAs -->
+        <div class="hero-left-content">
+          <div class="hero-tag">
+            <span class="tag-dot"></span>
+            <span>Trusted by 200+ clients</span>
+          </div>
+          <h2 class="hero-headline">Websites that turn visitors into clients</h2>
+          
+          <div class="hero-cta-group">
+            <a href="#contact" class="btn-primary">
+              <span>Start a Project</span>
+              <span class="btn-arrow-circle">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </span>
+            </a>
+            <a href="#projects" class="btn-secondary">
+              <span>View My Work</span>
+              <span class="btn-chevron">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Glassmorphic Social Proof Review Card -->
+        <div class="hero-right-content">
+          <div class="glass-review-card">
+            <div class="avatar-row">
+              <div class="avatar avatar-1">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&auto=format&fit=crop&q=80" alt="Client 1">
+              </div>
+              <div class="avatar avatar-2">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&auto=format&fit=crop&q=80" alt="Client 2">
+              </div>
+              <div class="avatar avatar-3">
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=80&auto=format&fit=crop&q=80" alt="Client 3">
+              </div>
+              <div class="avatar avatar-4">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&auto=format&fit=crop&q=80" alt="Client 4">
+              </div>
+              <div class="avatar avatar-5">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&auto=format&fit=crop&q=80" alt="Client 5">
+              </div>
+            </div>
+            
+            <p class="review-text">
+              <strong>99.6% Of My Clients Are Satisfied</strong> — Be One Of Them Today.
+            </p>
+
+            <div class="review-badges">
+              <span class="pill-badge">Free Consultation</span>
+              <span class="pill-badge">24h Response</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee Ticker Section -->
+    <div class="marquee-section">
+      <div class="marquee-track">
+        <div class="marquee-item">6 YEARS EXPERIENCE <span class="marquee-star">✦</span> 299+ DELIVERIES <span class="marquee-star">✦</span> 99% POSITIVE REVIEWS <span class="marquee-star">✦</span></div>
+        <div class="marquee-item">6 YEARS EXPERIENCE <span class="marquee-star">✦</span> 299+ DELIVERIES <span class="marquee-star">✦</span> 99% POSITIVE REVIEWS <span class="marquee-star">✦</span></div>
+        <div class="marquee-item">6 YEARS EXPERIENCE <span class="marquee-star">✦</span> 299+ DELIVERIES <span class="marquee-star">✦</span> 99% POSITIVE REVIEWS <span class="marquee-star">✦</span></div>
+        <div class="marquee-item">6 YEARS EXPERIENCE <span class="marquee-star">✦</span> 299+ DELIVERIES <span class="marquee-star">✦</span> 99% POSITIVE REVIEWS <span class="marquee-star">✦</span></div>
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+      <div class="about-container">
+        <div class="about-tag-col">
+          <div class="section-badge">
+            <span class="tag-dot"></span>
+            <span>About Me</span>
+          </div>
+        </div>
+        <div class="about-content-col">
+          <p class="about-bio">
+            Hey there, I'm Ayush Rajput — a web developer and UI/UX designer. I bridge the gap between aesthetic brilliance and technical precision. I don't just build sites that look expensive; I build systems designed to scale your business and dominate your niche.
+          </p>
+
+          <div class="hero-cta-group about-actions">
+            <a href="#contact" class="btn-primary">
+              <span>Start a Project</span>
+              <span class="btn-arrow-circle">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </span>
+            </a>
+            <a href="#projects" class="btn-secondary">
+              <span>View My Work</span>
+              <span class="btn-chevron">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Logos Strip -->
+    <section class="clients-section">
+      <div class="clients-container">
+        <div class="client-logo logo-blistex">Blistex</div>
+        <div class="client-logo logo-dixie">
+          <svg class="logo-mark" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a15 15 0 0 1 0 20"/><path d="M12 2a15 15 0 0 0 0 20"/></svg>
+          <span>DIXIE DOWNS</span>
+        </div>
+        <div class="client-logo logo-rogue">rogue<span class="accent-dot">.</span></div>
+        <div class="client-logo logo-perfect">Perfect</div>
+        <div class="client-logo logo-cdpet">CD.PET</div>
+        <div class="client-logo logo-trava">Trava</div>
+      </div>
+    </section>
+
+    <!-- Selected Work / Projects Section -->
+    <section class="projects-section" id="projects">
+      <div class="projects-container">
+        
+        <!-- Section Header -->
+        <div class="projects-header">
+          <div class="section-badge">
+            <span class="tag-dot"></span>
+            <span>Some Recent Projects</span>
+          </div>
+          <h2 class="section-title">Selected Work That Delivers Results</h2>
+        </div>
+
+        <!-- 2x2 Bento Grid -->
+        <div class="projects-grid">
+
+          <!-- Project 1: Lawyer Alexander -->
+          <div class="project-card">
+            <div class="card-mockup-wrapper mockup-lawyer">
+              <div class="watermark-bg">Lawyer</div>
+              <div class="desktop-monitor">
+                <div class="monitor-screen screen-alexander">
+                  <div class="screen-nav">
+                    <span class="screen-logo">Alexander</span>
+                    <span class="screen-badge">12K+ Won Cases</span>
+                  </div>
+                  <div class="screen-hero">
+                    <div class="screen-text">
+                      <h4>Your Trusted Legal Guidance</h4>
+                      <p>Alexander Partner</p>
+                    </div>
+                    <div class="screen-portrait">
+                      <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&auto=format&fit=crop&q=80" alt="Lawyer Alexander">
+                    </div>
+                  </div>
+                </div>
+                <div class="monitor-stand"></div>
+              </div>
+            </div>
+            <div class="card-meta">
+              <h3 class="card-title">Lawyer Alexander's Landing Page</h3>
+              <p class="card-description">Designed To Turn Visitors Into Consultation Bookings.</p>
+              <div class="card-tags">
+                <span class="card-pill">Web Design</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Trava Product Website -->
+          <div class="project-card">
+            <div class="card-mockup-wrapper mockup-trava">
+              <div class="watermark-bg trava-watermark">Trava</div>
+              <div class="phone-mockup">
+                <div class="phone-screen">
+                  <div class="phone-notch"></div>
+                  <div class="phone-content">
+                    <div class="phone-header">
+                      <span class="phone-logo">Trava</span>
+                    </div>
+                    <div class="phone-banner">
+                      <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=300&auto=format&fit=crop&q=80" alt="Trava Travel">
+                      <div class="phone-banner-text">
+                        <h5>Savvy travelling starts here.</h5>
+                        <button class="phone-btn">Plan Trip</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card-meta">
+              <h3 class="card-title">KeyPharma Company's Trava Product Website</h3>
+              <p class="card-description">Built To Guide Customers From Discovery To Purchase.</p>
+              <div class="card-tags">
+                <span class="card-pill">Web Development</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Hebrew Marketing Agency's Website -->
+          <div class="project-card">
+            <div class="card-mockup-wrapper mockup-agency">
+              <div class="laptop-mockup">
+                <div class="laptop-screen">
+                  <div class="agency-dashboard">
+                    <div class="agency-nav">
+                      <span class="agency-brand">CLiP</span>
+                      <div class="agency-dots"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="agency-content">
+                      <div class="agency-headline">
+                        <span class="agency-pill">Agency Growth</span>
+                        <h4>Digital Strategy & Brand Expansion</h4>
+                      </div>
+                      <div class="agency-widgets">
+                        <div class="widget lime-box">+340% Conversions</div>
+                        <div class="widget dark-box">Global Reach</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="laptop-base"></div>
+              </div>
+            </div>
+            <div class="card-meta">
+              <h3 class="card-title">Hebrew Marketing Agency's Website</h3>
+              <p class="card-description">Showcases services and attracts new business clients.</p>
+              <div class="card-tags">
+                <span class="card-pill">Web Development</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Robert's Legal Landing Page -->
+          <div class="project-card">
+            <div class="card-mockup-wrapper mockup-robert">
+              <div class="watermark-bg robert-watermark">Lawyer</div>
+              <div class="tablet-mockup">
+                <div class="tablet-screen">
+                  <div class="tablet-nav">
+                    <span>Robert Law</span>
+                    <span>Consultation</span>
+                  </div>
+                  <div class="tablet-body">
+                    <div class="tablet-info">
+                      <h4>Your Legal Solutions Partner</h4>
+                      <div class="tablet-stats">
+                        <div><strong>10+</strong> Yrs</div>
+                        <div><strong>98%</strong> Rate</div>
+                        <div><strong>260+</strong> Wins</div>
+                      </div>
+                    </div>
+                    <div class="tablet-img">
+                      <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&auto=format&fit=crop&q=80" alt="Robert Lawyer">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card-meta">
+              <h3 class="card-title">Robert's Legal Landing Page</h3>
+              <p class="card-description">Converts first-time visitors into legal leads.</p>
+              <div class="card-tags">
+                <span class="card-pill">Web Design</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy Banner -->
+    <section class="philosophy-section">
+      <div class="philosophy-container">
+        <h2 class="philosophy-text">I strive for pay attention to the smallest details</h2>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="testimonials-container">
+        
+        <!-- Header -->
+        <div class="testimonials-header">
+          <div class="section-badge">
+            <span class="tag-dot"></span>
+            <span>Client Testimonials</span>
+          </div>
+          <h2 class="section-title">Trusted By Founders, Loved By Users</h2>
+          <p class="section-subtitle">
+            Real feedback from ambitious teams and leaders who partnered with Ayush to elevate their digital brand and scale conversions.
+          </p>
+        </div>
+
+        <!-- Testimonial Cards Grid -->
+        <div class="testimonials-grid">
+          
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-top">
+              <div class="star-rating">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                <span class="rating-num">5.0</span>
+              </div>
+              <span class="testimonial-badge">+210% Conversion</span>
+            </div>
+            <p class="testimonial-quote">
+              "Ayush completely transformed our legal landing page into a client-generating engine. Our consultation inquiries jumped by 210% within three weeks. The cinematic scroll feel and attention to detail are simply unmatched."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&auto=format&fit=crop&q=80" alt="Marcus Vance">
+              </div>
+              <div class="author-details">
+                <h4 class="author-name">Marcus Vance</h4>
+                <p class="author-role">Founder & Managing Partner, Vance Legal</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card featured-testimonial">
+            <div class="testimonial-top">
+              <div class="star-rating">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                <span class="rating-num">5.0</span>
+              </div>
+              <span class="testimonial-badge highlight-badge">Product Launch</span>
+            </div>
+            <p class="testimonial-quote">
+              "Working with Ayush was the smoothest collaboration we’ve had in years. He bridges visual artistry and engineering precision effortlessly. The interactive storytelling he delivered blew our investors away."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80" alt="Elena Rostova">
+              </div>
+              <div class="author-details">
+                <h4 class="author-name">Elena Rostova</h4>
+                <p class="author-role">Head of Product, Trava Travel Tech</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <div class="testimonial-top">
+              <div class="star-rating">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                <span class="rating-num">5.0</span>
+              </div>
+              <span class="testimonial-badge">Scale & Systems</span>
+            </div>
+            <p class="testimonial-quote">
+              "Ayush doesn’t just build sites that look expensive; he creates systems that scale your business. Our bounce rates plummeted, and the bespoke design helped us close our Series-A funding round."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=120&auto=format&fit=crop&q=80" alt="David Chen">
+              </div>
+              <div class="author-details">
+                <h4 class="author-name">David Chen</h4>
+                <p class="author-role">Co-Founder & CTO, CLiP Analytics</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Trust Metrics Strip -->
+        <div class="trust-metrics-bar">
+          <div class="trust-metric">
+            <span class="metric-value">99.6%</span>
+            <span class="metric-label">Client Satisfaction</span>
+          </div>
+          <div class="trust-metric">
+            <span class="metric-value">299+</span>
+            <span class="metric-label">Completed Deliveries</span>
+          </div>
+          <div class="trust-metric">
+            <span class="metric-value">12+</span>
+            <span class="metric-label">Design & Dev Accolades</span>
+          </div>
+          <div class="trust-metric">
+            <span class="metric-value">100%</span>
+            <span class="metric-label">On-Time Execution</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact & Luxury Portfolio Footer -->
+    <footer class="site-footer" id="contact">
+      <!-- Big Call To Action Banner -->
+      <div class="footer-cta-wrapper">
+        <div class="footer-cta-container">
+          <div class="section-badge">
+            <span class="tag-dot"></span>
+            <span>Get In Touch</span>
+          </div>
+          <h2 class="footer-cta-title">LET'S BUILD SOMETHING EXTRAORDINARY TOGETHER</h2>
+          <p class="footer-cta-desc">
+            Currently accepting select freelance design & development projects, creative direction, and high-impact digital ventures worldwide.
+          </p>
+          <div class="footer-cta-actions">
+            <a href="mailto:hello@ayushrajput.dev" class="btn-primary cta-large">
+              <span>Start a Project</span>
+              <span class="btn-arrow-circle">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </span>
+            </a>
+            <a href="mailto:hello@ayushrajput.dev" class="btn-email-link">
+              <span class="email-icon">✉</span>
+              <span>hello@ayushrajput.dev</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Footer Columns -->
+      <div class="footer-main">
+        <div class="footer-grid">
+          <!-- Col 1: Brand & Availability -->
+          <div class="footer-col col-brand">
+            <span class="footer-brand">AYUSHWEB</span>
+            <p class="footer-tagline">
+              Crafting high-converting, performance-driven digital experiences for ambitious brands and forward-thinking businesses.
+            </p>
+            <div class="footer-availability">
+              <span class="status-pulse"></span>
+              <span>Available for Q1 / Q2 Projects</span>
+            </div>
+          </div>
+
+          <!-- Col 2: Navigation -->
+          <div class="footer-col">
+            <h4 class="footer-heading">Navigation</h4>
+            <ul class="footer-links-list">
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#about">About Me</a></li>
+              <li><a href="#projects">Selected Works</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#testimonials">Testimonials</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 3: Capabilities -->
+          <div class="footer-col">
+            <h4 class="footer-heading">Capabilities</h4>
+            <ul class="footer-links-list">
+              <li><a href="#projects">UI/UX Design</a></li>
+              <li><a href="#projects">Web Development</a></li>
+              <li><a href="#projects">Interactive Canvas</a></li>
+              <li><a href="#projects">Conversion Optimization</a></li>
+              <li><a href="#projects">Design Systems</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 4: Social / Connect -->
+          <div class="footer-col">
+            <h4 class="footer-heading">Connect</h4>
+            <ul class="footer-links-list">
+              <li><a href="https://github.com" target="_blank" rel="noopener">GitHub <span class="ext-arrow">↗</span></a></li>
+              <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn <span class="ext-arrow">↗</span></a></li>
+              <li><a href="https://twitter.com" target="_blank" rel="noopener">X (Twitter) <span class="ext-arrow">↗</span></a></li>
+              <li><a href="https://dribbble.com" target="_blank" rel="noopener">Dribbble <span class="ext-arrow">↗</span></a></li>
+              <li><a href="https://read.cv" target="_blank" rel="noopener">ReadCV <span class="ext-arrow">↗</span></a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Footer Bottom Bar -->
+        <div class="footer-bottom-bar">
+          <div class="footer-bottom-left">
+            <p>© 2026 Ayush Rajput. All rights reserved.</p>
+          </div>
+          <div class="footer-bottom-center">
+            <span class="location-badge">📍 New Delhi, India • UTC+5:30</span>
+          </div>
+          <div class="footer-bottom-right">
+            <a href="#hero" class="back-to-top">
+              <span>Back to top</span>
+              <span class="arrow-up">↑</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
