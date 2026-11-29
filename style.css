@@ -865,9 +865,9 @@ body {
   z-index: 1;
 }
 
-/* Mockup 1: Lawyer Alexander */
-.mockup-lawyer {
-  background: radial-gradient(circle at 50% 50%, #201712 0%, #100b08 100%);
+/* Mockup 1: Web Development */
+.mockup-webdev {
+  background: radial-gradient(circle at 50% 50%, #221610 0%, #100a07 100%);
 }
 
 .desktop-monitor {
@@ -885,12 +885,14 @@ body {
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8);
 }
 
-.screen-alexander .screen-nav {
+.screen-webdev .screen-nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-bottom: 14px;
   font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
   color: rgba(255, 255, 255, 0.7);
 }
 
@@ -900,9 +902,10 @@ body {
   padding: 3px 8px;
   border-radius: 4px;
   font-size: 10px;
+  font-weight: 600;
 }
 
-.screen-alexander .screen-hero {
+.screen-webdev .screen-hero {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -910,7 +913,7 @@ body {
 }
 
 .screen-text h4 {
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 700;
   margin-bottom: 4px;
   color: #ffffff;
@@ -919,6 +922,7 @@ body {
 .screen-text p {
   font-size: 11px;
   color: rgba(255, 255, 255, 0.6);
+  line-height: 1.4;
 }
 
 .screen-portrait {
@@ -926,6 +930,7 @@ body {
   height: 100px;
   border-radius: 8px;
   overflow: hidden;
+  flex-shrink: 0;
 }
 
 .screen-portrait img {
@@ -943,15 +948,15 @@ body {
   border-bottom-right-radius: 6px;
 }
 
-/* Mockup 2: Trava Phone */
-.mockup-trava {
-  background: radial-gradient(circle at 50% 50%, #162432 0%, #0c141d 100%);
+/* Mockup 2: Meta Ads Run */
+.mockup-metaads {
+  background: radial-gradient(circle at 50% 50%, #1a1532 0%, #0d0a1c 100%);
 }
 
-.trava-watermark {
+.meta-watermark {
   font-family: var(--font-heading);
-  font-size: 130px;
-  color: rgba(255, 255, 255, 0.07);
+  font-size: 95px;
+  color: rgba(255, 255, 255, 0.06);
 }
 
 .phone-mockup {
@@ -960,17 +965,17 @@ body {
   width: 190px;
   height: 330px;
   background: #000;
-  border: 4px solid #2d3b48;
+  border: 4px solid #282042;
   border-radius: 36px;
   padding: 10px;
   box-shadow: 0 25px 50px rgba(0, 0, 0, 0.8);
 }
 
-.phone-screen {
+.screen-metaads {
   width: 100%;
   height: 100%;
   border-radius: 26px;
-  background: #0c1824;
+  background: #0f0b20;
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -988,20 +993,55 @@ body {
   padding: 8px;
 }
 
-.phone-header .phone-logo {
-  font-size: 13px;
-  font-weight: 800;
-  color: #fff;
+.meta-ad-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
 }
 
-.phone-banner {
-  margin-top: 10px;
+.meta-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meta-profile-circle {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0084ff, #a033ff);
+}
+
+.meta-brand-row h6 {
+  font-size: 10px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.1;
+}
+
+.meta-sponsored {
+  font-size: 8px;
+  color: rgba(255, 255, 255, 0.5);
+  display: block;
+}
+
+.roas-pill {
+  font-size: 9px;
+  font-weight: 800;
+  background: rgba(0, 200, 115, 0.2);
+  color: #00ff91;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.meta-banner {
   border-radius: 12px;
   overflow: hidden;
   position: relative;
 }
 
-.phone-banner img {
+.meta-banner img {
   width: 100%;
   height: 160px;
   object-fit: cover;
@@ -1013,171 +1053,228 @@ body {
   bottom: 0;
   left: 0;
   width: 100%;
-  padding: 10px;
-  background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.85));
+  padding: 8px 10px;
+  background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.9));
 }
 
 .phone-banner-text h5 {
-  font-size: 11px;
+  font-size: 10.5px;
   color: #fff;
   margin-bottom: 6px;
+  font-weight: 600;
 }
 
-.phone-btn {
+.meta-btn {
   font-size: 9px;
   font-weight: 700;
-  background: #00b0ff;
-  color: #000;
+  background: #0084ff;
+  color: #fff;
   border: none;
   padding: 4px 8px;
   border-radius: 4px;
+  cursor: pointer;
 }
 
-/* Mockup 3: Hebrew Agency Laptop */
-.mockup-agency {
-  background: radial-gradient(circle at 50% 50%, #192015 0%, #0d120a 100%);
+/* Mockup 3: Social Media Management */
+.mockup-social {
+  background: radial-gradient(circle at 50% 50%, #251616 0%, #110909 100%);
 }
 
-.laptop-mockup {
+.social-watermark {
+  font-family: var(--font-heading);
+  font-size: 100px;
+  color: rgba(255, 255, 255, 0.06);
+}
+
+.social-mockup {
+  position: relative;
+  z-index: 2;
+  width: 86%;
+  max-width: 420px;
+  background: #000;
+  border: 4px solid #331c1c;
+  border-radius: 20px;
+  padding: 12px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.85);
+}
+
+.screen-social {
+  background: #140b0b;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.social-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 12px;
+}
+
+.social-reach-badge {
+  background: rgba(255, 68, 68, 0.18);
+  color: #ff6e6e;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 9.5px;
+  font-weight: 700;
+}
+
+.social-tiles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.social-tile {
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  background: #201010;
+}
+
+.social-tile img {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+  display: block;
+}
+
+.social-tile span {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  font-size: 8px;
+  font-weight: 700;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 2px 4px;
+  text-align: center;
+}
+
+.social-stats-row {
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 10px;
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.social-stats-row strong {
+  display: block;
+  font-size: 13px;
+  color: #ff8544;
+}
+
+/* Mockup 4: AI Automation */
+.mockup-ai {
+  background: radial-gradient(circle at 50% 50%, #102419 0%, #08120c 100%);
+}
+
+.ai-watermark {
+  font-family: var(--font-heading);
+  font-size: 100px;
+  color: rgba(255, 255, 255, 0.06);
+}
+
+.ai-laptop-mockup {
   position: relative;
   z-index: 2;
   width: 88%;
   max-width: 440px;
 }
 
-.laptop-screen {
-  background: #0d140e;
-  border: 3px solid #273428;
+.screen-ai {
+  background: #08140c;
+  border: 3px solid #1c3624;
   border-radius: 14px 14px 0 0;
   padding: 16px;
 }
 
-.agency-nav {
+.ai-workflow-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-bottom: 16px;
 }
 
-.agency-brand {
-  font-size: 14px;
-  font-weight: 800;
-  color: #a4ff00;
-}
-
-.agency-dots span {
-  display: inline-block;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.3);
-  margin-left: 4px;
-}
-
-.agency-headline .agency-pill {
-  font-size: 9.5px;
-  padding: 3px 8px;
-  background: rgba(164, 255, 0, 0.15);
-  color: #a4ff00;
-  border-radius: 999px;
-}
-
-.agency-headline h4 {
-  font-size: 16px;
-  font-weight: 700;
-  margin-top: 8px;
-  color: #ffffff;
-}
-
-.agency-widgets {
-  display: flex;
-  gap: 10px;
-  margin-top: 14px;
-}
-
-.widget {
-  padding: 8px 12px;
-  border-radius: 8px;
+.ai-brand {
   font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #00ff88;
+}
+
+.ai-status-badge {
+  font-size: 9.5px;
+  padding: 2px 8px;
+  background: rgba(0, 255, 136, 0.15);
+  color: #00ff88;
+  border-radius: 999px;
   font-weight: 600;
 }
 
-.lime-box {
-  background: #a4ff00;
-  color: #0d140e;
+.ai-nodes-flow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 16px;
 }
 
-.dark-box {
-  background: rgba(255, 255, 255, 0.08);
-  color: #fff;
+.ai-node {
+  background: rgba(0, 255, 136, 0.08);
+  border: 1px solid rgba(0, 255, 136, 0.22);
+  border-radius: 8px;
+  padding: 8px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+  font-size: 9px;
+  font-weight: 600;
+  color: #ffffff;
+  flex: 1;
+}
+
+.node-icon {
+  font-size: 14px;
+}
+
+.ai-node-connector {
+  color: #00ff88;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.ai-metrics-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 10px;
+}
+
+.ai-metric-pill {
+  font-size: 9px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.06);
+  padding: 3px 8px;
+  border-radius: 4px;
 }
 
 .laptop-base {
   height: 10px;
   background: #1c271d;
   border-radius: 0 0 10px 10px;
-}
-
-/* Mockup 4: Robert Tablet */
-.mockup-robert {
-  background: radial-gradient(circle at 50% 50%, #201712 0%, #100b08 100%);
-}
-
-.robert-watermark {
-  font-size: 110px;
-}
-
-.tablet-mockup {
-  position: relative;
-  z-index: 2;
-  width: 82%;
-  max-width: 400px;
-  background: #000;
-  border: 5px solid #2a1f18;
-  border-radius: 20px;
-  padding: 12px;
-  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.85);
-}
-
-.tablet-screen {
-  background: #150f0c;
-  border-radius: 12px;
-  padding: 14px;
-}
-
-.tablet-nav {
-  display: flex;
-  justify-content: space-between;
-  font-size: 11px;
-  color: rgba(255, 255, 255, 0.6);
-  margin-bottom: 12px;
-}
-
-.tablet-body {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-}
-
-.tablet-info h4 {
-  font-size: 15px;
-  font-weight: 700;
-  color: #fff;
-  margin-bottom: 10px;
-}
-
-.tablet-stats {
-  display: flex;
-  gap: 10px;
-  font-size: 10px;
-  color: rgba(255, 255, 255, 0.6);
-}
-
-.tablet-stats strong {
-  display: block;
-  font-size: 13px;
-  color: #ff8544;
 }
 
 .tablet-img {
