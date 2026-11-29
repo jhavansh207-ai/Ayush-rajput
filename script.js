@@ -89,8 +89,19 @@
   }
 
   // Update target fraction from scroll position
+  const cutoutLayer = document.getElementById('hero-cutout-layer');
+
+  function updateCutoutOpacity(scrollTop) {
+    if (!cutoutLayer) return;
+    const fadeDistance = window.innerHeight * 0.45;
+    const opacity = Math.max(0, 1 - (scrollTop / fadeDistance));
+    cutoutLayer.style.opacity = opacity;
+    cutoutLayer.style.visibility = opacity <= 0 ? 'hidden' : 'visible';
+  }
+
   function updateScroll() {
     const scrollTop = window.scrollY || window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
+    updateCutoutOpacity(scrollTop);
     const scrollHeight = Math.max(
       document.body.scrollHeight,
       document.documentElement.scrollHeight,
