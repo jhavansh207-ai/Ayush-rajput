@@ -7,7 +7,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="ayush-cutout.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -98,18 +97,17 @@
       <div class="ambient-glow glow-left"></div>
       <div class="ambient-glow glow-right"></div>
 
-      <!-- Giant Editorial Background Typography (Layered behind character) -->
+      <!-- Giant Editorial Background Typography (Layered BEHIND Character) -->
       <div class="hero-typography-container">
-        <span class="hero-eyebrow">HI, I AM</span>
-        <h1 class="hero-giant-name">
-          <span class="hero-name-word hero-name-first">AYUSH</span>
-          <span class="hero-name-spacer"></span>
-          <span class="hero-name-word hero-name-last">RAJPUT</span>
+        <span class="hero-eyebrow">HI, I am</span>
+        <h1 class="hero-giant-name hero-split-name">
+          <span class="name-part name-first">AYUSH</span>
+          <span class="name-part name-last">RAJPUT</span>
         </h1>
       </div>
 
-      <!-- Foreground Character Cutout Layer (Character placed in front of name) -->
-      <div class="hero-cutout-layer" id="hero-cutout-layer">
+      <!-- Foreground Character Cutout (Layered IN FRONT of Typography) -->
+      <div class="hero-character-layer" id="hero-cutout-layer" aria-hidden="true">
         <img src="ayush-cutout.png" alt="Ayush Rajput" class="hero-cutout-img" id="hero-cutout-img">
       </div>
 

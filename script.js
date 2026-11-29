@@ -89,19 +89,8 @@
   }
 
   // Update target fraction from scroll position
-  const cutoutLayer = document.getElementById('hero-cutout-layer');
-
-  function updateCutoutOpacity(scrollTop) {
-    if (!cutoutLayer) return;
-    const fadeDistance = window.innerHeight * 0.45;
-    const opacity = Math.max(0, 1 - (scrollTop / fadeDistance));
-    cutoutLayer.style.opacity = opacity;
-    cutoutLayer.style.visibility = opacity <= 0 ? 'hidden' : 'visible';
-  }
-
   function updateScroll() {
     const scrollTop = window.scrollY || window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
-    updateCutoutOpacity(scrollTop);
     const scrollHeight = Math.max(
       document.body.scrollHeight,
       document.documentElement.scrollHeight,
@@ -118,6 +107,9 @@
     }
   }
 
+  // Hero cutout element for layering over typography
+  const heroCutout = document.getElementById('hero-cutout-layer');
+
   // Main animation render loop with smooth interpolation
   function loop() {
     // Interpolate towards target scroll position
@@ -126,6 +118,13 @@
       currentFraction = targetFraction;
     } else {
       currentFraction += diff * LERP_FACTOR;
+    }
+
+    // Smoothly dissolve hero cutout as video scrubbing begins (over first 3% of scroll)
+    if (heroCutout) {
+      const cutoutOpacity = Math.max(0, Math.min(1, 1 - (currentFraction * 30)));
+      heroCutout.style.opacity = cutoutOpacity.toFixed(3);
+      heroCutout.style.visibility = cutoutOpacity <= 0.001 ? 'hidden' : 'visible';
     }
 
     // Map 0.0 - 1.0 to frame index (0 to FRAME_COUNT - 1)

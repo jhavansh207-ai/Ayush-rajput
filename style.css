@@ -464,14 +464,14 @@ body {
   background: radial-gradient(circle, rgba(235, 75, 10, 0.22) 0%, transparent 70%);
 }
 
-/* Giant Headline Typography (Layered behind character) */
+/* Giant Headline Typography (Layered BEHIND Character Cutout) */
 .hero-typography-container {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   margin-top: 20px;
   position: relative;
-  z-index: 2; /* Sits behind character cutout (z-index: 3) */
+  z-index: 2;
   width: 100%;
 }
 
@@ -486,49 +486,52 @@ body {
 
 .hero-giant-name {
   font-family: var(--font-display);
-  font-size: clamp(5.5rem, 15vw, 13rem);
+  font-size: clamp(5rem, 14vw, 12rem);
   line-height: 0.88;
   letter-spacing: -0.01em;
   text-transform: uppercase;
   color: #ffffff;
   user-select: none;
   text-shadow: 0 10px 40px rgba(0, 0, 0, 0.7);
+  width: 100%;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  width: 100%;
 }
 
-.hero-name-word {
+.hero-giant-name .name-part {
   display: inline-block;
-  white-space: nowrap;
 }
 
-.hero-name-spacer {
-  flex: 1;
-  min-width: 60px;
+.hero-giant-name .name-first {
+  text-align: left;
 }
 
-/* Foreground Character Cutout Layer (Text behind character effect) */
-.hero-cutout-layer {
-  position: absolute;
+.hero-giant-name .name-last {
+  text-align: right;
+}
+
+/* Foreground Character Cutout (Layered IN FRONT of Typography) */
+.hero-character-layer {
+  position: fixed;
   top: 0;
-  left: 50%;
-  transform: translateX(-50%);
+  left: 0;
   width: 100vw;
   height: 100vh;
-  height: 100dvh;
-  z-index: 3; /* Placed in front of typography, behind hero bottom controls (z-index: 20) */
   pointer-events: none;
+  z-index: 3;
   overflow: hidden;
-  transition: opacity 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.1s linear;
 }
 
 .hero-cutout-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
+  object-position: center center;
   display: block;
 }
 
@@ -1903,15 +1906,12 @@ body {
     gap: 32px;
   }
   .hero-giant-name {
-    font-size: clamp(2.4rem, 12vw, 4.8rem);
+    font-size: clamp(2.4rem, 11vw, 4.2rem);
     line-height: 0.9;
     letter-spacing: 0.01em;
+    width: 100%;
     display: flex;
     justify-content: space-between;
-    align-items: center;
-  }
-  .hero-name-spacer {
-    min-width: 24px;
   }
   .hero-headline {
     font-size: 1.85rem;
