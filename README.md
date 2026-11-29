@@ -30,5 +30,9 @@ scroll-video-animation/
 1. **Direct Browser**: Open `index.html` directly in any web browser.
 2. **Local Server**: Run `.\start-server.ps1` in PowerShell to preview at `http://localhost:8080/`.
 
+## 📬 Contact
+- **WhatsApp**: [+91 9220242689](https://wa.me/919220242689)
+- **Website**: [ayush-rajput.vercel.app](https://ayush-rajput.vercel.app/)
+
 ---
 © 2026 Ayush Rajput. All rights reserved.
