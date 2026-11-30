@@ -468,47 +468,51 @@ body {
 .hero-typography-container {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  margin-top: 20px;
+  align-items: center;
+  margin-top: 10px;
   position: relative;
   z-index: 2;
   width: 100%;
 }
 
 .hero-eyebrow {
+  align-self: flex-start;
   color: var(--brand-orange);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  margin-bottom: 4px;
+  margin-bottom: 6px;
 }
 
 .hero-giant-name {
   font-family: var(--font-display);
-  font-size: clamp(5rem, 14vw, 12rem);
-  line-height: 0.88;
-  letter-spacing: -0.01em;
+  font-size: clamp(6.5rem, 16vw, 13.5rem);
+  line-height: 0.82;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
   color: #ffffff;
   user-select: none;
   text-shadow: 0 10px 40px rgba(0, 0, 0, 0.7);
   width: 100%;
   display: flex;
-  justify-content: space-between;
+  flex-direction: column;
   align-items: center;
+  justify-content: center;
+  text-align: center;
 }
 
-.hero-giant-name .name-part {
-  display: inline-block;
+.hero-stacked-name .name-line {
+  display: block;
+  text-align: center;
 }
 
-.hero-giant-name .name-first {
-  text-align: left;
+.hero-stacked-name .line-1 {
+  letter-spacing: 0.04em;
 }
 
-.hero-giant-name .name-last {
-  text-align: right;
+.hero-stacked-name .line-2 {
+  letter-spacing: 0.02em;
 }
 
 /* Foreground Character Cutout (Layered IN FRONT of Typography) */
@@ -541,7 +545,7 @@ body {
   align-items: flex-end;
   justify-content: space-between;
   gap: 40px;
-  margin-top: 18vh;
+  margin-top: 6vh;
   position: relative;
   z-index: 20;
 }
@@ -1906,12 +1910,14 @@ body {
     gap: 32px;
   }
   .hero-giant-name {
-    font-size: clamp(2.4rem, 11vw, 4.2rem);
-    line-height: 0.9;
-    letter-spacing: 0.01em;
+    font-size: clamp(3.6rem, 16vw, 6rem);
+    line-height: 0.84;
+    letter-spacing: 0.02em;
     width: 100%;
     display: flex;
-    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
   }
   .hero-headline {
     font-size: 1.85rem;
